@@ -1,0 +1,23 @@
+FIXFLOW RECOVERY PACKAGE
+
+This source snapshot was reconstructed from the FixFlow ZIP supplied in the conversation.
+It preserves the project working-tree files present in that archive, including local uncommitted
+source and migration files. It is a recovery BASELINE, not a production-ready release.
+
+Intentionally excluded for safety/size:
+- .env.local and other machine-specific environment files
+- .git history and repository credentials (review/rotate secrets before reconnecting Git)
+- node_modules, .output, .tanstack and Supabase local temp/branch metadata
+
+Setup on the new PC:
+1. Extract this ZIP to a normal project folder.
+2. Open that folder in VS Code.
+3. Run npm ci to install dependencies.
+4. Copy .env.example to .env.local and fill in only the required local values.
+5. Do not run database migrations until the migration journal and local Supabase setup have been reviewed.
+
+Known recovery findings at time of packaging:
+- Migrations 0007 and 0008 are present as working-tree SQL files.
+- The Drizzle journal in this snapshot stops at 0007; migration 0008 still needs to be registered/reviewed.
+- The report route still has the pre-Phase-1B OTP wiring; the later Phase 1B repairs must be reconstructed and re-verified.
+- This package must not be treated as production-ready.

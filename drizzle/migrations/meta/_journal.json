@@ -1,0 +1,90 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1793913390901,
+      "tag": "0000_fixflow_corridor_hills_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794940000000,
+      "tag": "0001_phase1_security_rbac",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794957601714,
+      "tag": "0002_phase2_database_integrity",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1794957601715,
+      "tag": "0003_phase3_maintenance_workflow",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795002897493,
+      "tag": "0004_phase4_notifications",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795212662508,
+      "tag": "0005_phase5_management_workflow_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795227819409,
+      "tag": "0006_phase6_management_workflow_guard_hardening",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795305977104,
+      "tag": "0007_student_email_otp_hardening",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796148129701,
+      "tag": "0008_student_otp_abuse_protection",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796148129702,
+      "tag": "0009_student_otp_recovery_hardening",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796230632393,
+      "tag": "0010_student_unverified_reporting",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796230632394,
+      "tag": "0011_public_unverified_report_claims",
+      "breakpoints": true
+    }
+  ]
+}

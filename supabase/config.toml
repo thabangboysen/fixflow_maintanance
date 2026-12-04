@@ -1,0 +1,10 @@
+project_id = "fixflow-local"
+
+[auth.email]
+otp_length = 6
+otp_expiry = 300
+max_frequency = "1m"
+
+[auth.email.template.magic_link]
+subject = "Your FixFlow verification code"
+content_path = "./supabase/templates/magic_link.html"
