@@ -1,0 +1,16 @@
+﻿node_modules/
+.output/
+dist/
+.vercel/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local Supabase temporary files
+supabase/.temp/
