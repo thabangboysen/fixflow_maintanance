@@ -97,7 +97,16 @@ async function reserveSubmission(
     _ip_fingerprint: fingerprint("ip", address),
     _student_fingerprint: fingerprint(intent === "submit" ? "student" : "reference", rateLimitKey),
   });
-  if (error) throw new Error("Could not verify the student reporting rate limit.");
+  if (error) {
+    console.error("[Student report] Rate-limit RPC error:", {
+      code: error.code,
+      message: error.message,
+      details: error.details,
+      hint: error.hint,
+    });
+
+    throw new Error("Could not verify the student reporting rate limit.");
+  }
   if (!data) return false;
   return true;
 }
